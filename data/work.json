@@ -63,6 +63,22 @@
    }
   },
   {
+   "id": "ink-under-motion",
+   "title": "Ink Under Motion",
+   "line": "Nine ink drawings, thirteen ways to move them, one blind eye.",
+   "year": 2026,
+   "date": "2026-11-30",
+   "inProgress": false,
+   "track": "drawing",
+   "url": "https://studionephele.com/work/ink-under-motion",
+   "frame": {
+    "src": "https://studionephele.com/img/ium-drawing-s2-w640.webp",
+    "alt": "An ink drawing of a deck-hand running along a catwalk with a torch, black line and solid black on white, the stand-in the bench gave every engine for its sprint",
+    "credit": "Stand-in drawing made for the bench by Studio Nephele with Nano Banana 2.1 through Runway's API; AI-generated",
+    "model": "Nano Banana 2.1 (Google, via Runway's API)"
+   }
+  },
+  {
    "id": "herebeink",
    "title": "Here Be Ink",
    "line": "Photograph where the camera measured, ink where a model imagined.",
