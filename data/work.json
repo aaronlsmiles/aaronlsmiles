@@ -63,6 +63,21 @@
    }
   },
   {
+   "id": "mostly-giraffe",
+   "title": "Mostly Giraffe",
+   "line": "A one-minute wooden toy film in which every frame was drawn by code.",
+   "year": 2026,
+   "date": "2026-12-04",
+   "inProgress": false,
+   "track": "film",
+   "url": "https://studionephele.com/work/mostly-giraffe",
+   "frame": {
+    "src": "https://studionephele.com/img/mg-hole-f380-w640.webp",
+    "alt": "Close on the toy giraffe's head: one eye in place and the other socket empty, so the spider waiting on the web frame behind him shows through the hole",
+    "credit": "Drawn by code in Blender (Cycles); no camera and no image model"
+   }
+  },
+  {
    "id": "ink-under-motion",
    "title": "Ink Under Motion",
    "line": "Nine ink drawings, thirteen ways to move them, one blind eye.",
