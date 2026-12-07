@@ -3,71 +3,11 @@
  "site": "https://studionephele.com",
  "work": [
   {
-   "id": "limnthebeat",
-   "title": "Limn the Beat",
-   "line": "How late can a generated partner be before you stop playing with it?",
-   "year": 2026,
-   "date": "2026-11-08",
-   "inProgress": true,
-   "track": "sound",
-   "url": "https://studionephele.com/work/limnthebeat",
-   "frame": {
-    "src": "https://studionephele.com/img/ltb-rig-w640.webp",
-    "alt": "The rig, photographed from the side: a phone on a tall stand looks down at a white page taped to a speckled terrazzo desk, a small drawn drummer and drum on the page and a tape measure laid beside it",
-    "credit": "Studio Nephele"
-   }
-  },
-  {
-   "id": "octopusandthetree",
-   "title": "The Octopus & The Tree",
-   "line": "My own verse love story, made into a picture-book film and a book",
-   "year": 2026,
-   "date": "2026-11-03",
-   "inProgress": true,
-   "track": "film",
-   "url": "https://studionephele.com/work/octopusandthetree",
-   "frame": {
-    "src": "https://studionephele.com/img/ott-sea-w640.webp",
-    "alt": "A drawn picture-book scene: an orange octopus with round eyes looks up out of a dark sea at a small sandy island with one leafy tree",
-    "model": "Nano Banana 2.1"
-   }
-  },
-  {
-   "id": "off-the-stencil",
-   "title": "Off the Stencil (working title)",
-   "line": "A made personality built from what only a made being can do",
-   "year": 2026,
-   "date": "2026-11-02",
-   "inProgress": true,
-   "track": "film",
-   "url": "https://studionephele.com/work/off-the-stencil",
-   "frame": {
-    "src": "https://studionephele.com/img/ots-sketch-looks-away-w640.webp",
-    "alt": "An ink-drawn figure seen from behind at a real kitchen desk, pen in hand, drawing the wall that is behind the camera",
-    "model": "Nano Banana 2.1"
-   }
-  },
-  {
-   "id": "untitled-world",
-   "title": "Project Nephele",
-   "line": "A science-fantasy world I first designed as a teenager, now rebuilt in “ink”. Each round of concept art is judged against criteria set before it is made. In progress; the story and anime stay private for now.",
-   "year": 2026,
-   "date": "2026-07-23",
-   "inProgress": true,
-   "track": "film",
-   "url": "https://studionephele.com/#strip-untitled-world",
-   "frame": {
-    "src": "https://studionephele.com/img/world-teaser-w640.webp",
-    "alt": "A canyon split down the middle, a thread of gold far below and a small figure at its edge, seen from behind.",
-    "model": "Gemini 2.5 Flash Image"
-   }
-  },
-  {
    "id": "mostly-giraffe",
    "title": "Mostly Giraffe",
    "line": "A one-minute wooden toy film in which every frame was drawn by code.",
    "year": 2026,
-   "date": "2026-12-04",
+   "date": "2026-12-06",
    "inProgress": false,
    "track": "film",
    "url": "https://studionephele.com/work/mostly-giraffe",
@@ -94,6 +34,36 @@
    }
   },
   {
+   "id": "limnthebeat",
+   "title": "Limn the Beat",
+   "line": "How late can a generated partner be before you stop playing with it?",
+   "year": 2026,
+   "date": "2026-11-08",
+   "inProgress": true,
+   "track": "sound",
+   "url": "https://studionephele.com/work/limnthebeat",
+   "frame": {
+    "src": "https://studionephele.com/img/ltb-rig-w640.webp",
+    "alt": "The rig, photographed from the side: a phone on a tall stand looks down at a white page taped to a speckled terrazzo desk, a small drawn drummer and drum on the page and a tape measure laid beside it",
+    "credit": "Studio Nephele"
+   }
+  },
+  {
+   "id": "untitled-world",
+   "title": "Project Nephele",
+   "line": "A science-fantasy world I first designed as a teenager, now rebuilt in “ink”. Each round of concept art is judged against criteria set before it is made. In progress; the story and anime stay private for now.",
+   "year": 2026,
+   "date": "2026-07-23",
+   "inProgress": true,
+   "track": "film",
+   "url": "https://studionephele.com/#strip-untitled-world",
+   "frame": {
+    "src": "https://studionephele.com/img/world-teaser-w640.webp",
+    "alt": "A canyon split down the middle, a thread of gold far below and a small figure at its edge, seen from behind.",
+    "model": "Gemini 2.5 Flash Image"
+   }
+  },
+  {
    "id": "herebeink",
    "title": "Here Be Ink",
    "line": "Photograph where the camera measured, ink where a model imagined.",
@@ -107,6 +77,21 @@
     "alt": "A still from the film: a pen line drawn across the floor of a doorway. The room's walls either side are a soft photograph; past the line, the doorway is drawn in cross-hatched ink on paper",
     "credit": "Measured half: Aaron Smiles's own capture. Imagined half generated with World Labs Marble (marble-1.1-plus), re-rendered in ink by the page",
     "model": "World Labs Marble (marble-1.1-plus)"
+   }
+  },
+  {
+   "id": "off-the-stencil",
+   "title": "Off the Stencil (working title)",
+   "line": "A made personality built from what only a made being can do",
+   "year": 2026,
+   "date": "2026-11-02",
+   "inProgress": true,
+   "track": "film",
+   "url": "https://studionephele.com/work/off-the-stencil",
+   "frame": {
+    "src": "https://studionephele.com/img/ots-sketch-looks-away-w640.webp",
+    "alt": "An ink-drawn figure seen from behind at a real kitchen desk, pen in hand, drawing the wall that is behind the camera",
+    "model": "Nano Banana 2.1"
    }
   },
   {
@@ -167,6 +152,21 @@
     "alt": "A still from the film: the wish \"Let it rain.\" played twice over a drawn railway yard, light rain on the left and, on the right, heavy black rain falling into a pool on the track",
     "credit": "Start frame StillDrawn est-line-2 (Aaron Smiles), CC BY 4.0, doi:10.5281/zenodo.23072784, cropped and animated; clips by Runway Gen-4.5, not CC BY",
     "model": "Runway Gen-4.5"
+   }
+  },
+  {
+   "id": "octopusandthetree",
+   "title": "The Octopus & The Tree",
+   "line": "My own verse love story, made into a picture-book film and a book",
+   "year": 2026,
+   "date": "2026-11-03",
+   "inProgress": true,
+   "track": "film",
+   "url": "https://studionephele.com/work/octopusandthetree",
+   "frame": {
+    "src": "https://studionephele.com/img/ott-sea-w640.webp",
+    "alt": "A drawn picture-book scene: an orange octopus with round eyes looks up out of a dark sea at a small sandy island with one leafy tree",
+    "model": "Nano Banana 2.1"
    }
   },
   {
