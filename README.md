@@ -55,7 +55,7 @@ Some new computer tools can turn a drawing into a moving video. They don't copy 
 </picture>
 </a>
 
-Redrawn 11 Dec 2026 from the studio's Work list and GitHub.
+Redrawn 12 Dec 2026 from the studio's Work list and GitHub.
 
 ### Research and data
 
@@ -72,10 +72,10 @@ Everything else: [studionephele.com/research](https://studionephele.com/research
 <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/plate-narrow-dark.svg">
 <source media="(max-width: 600px)" srcset="assets/plate-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/plate-wide-dark.svg">
-<img src="assets/plate-wide-light.svg" width="100%" alt="The year in ink: 2,855 contributions from 2025-12-07 to 2026-12-11, one dot a day, bigger on busier days. The busiest day was 2026-11-03, with 217.">
+<img src="assets/plate-wide-light.svg" width="100%" alt="The year in ink: 2,862 contributions from 2025-12-07 to 2026-12-12, one dot a day, bigger on busier days. The busiest day was 2026-11-03, with 217.">
 </picture>
 
-2,855 contributions in the last year, 2,148 of them in private repos. One dot a day; the bigger the dot, the busier the day.
+2,862 contributions in the last year, 2,155 of them in private repos. One dot a day; the bigger the dot, the busier the day.
 
 <details>
 <summary>Credits, and how this page is made</summary>
