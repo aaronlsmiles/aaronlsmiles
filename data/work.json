@@ -3,6 +3,21 @@
  "site": "https://studionephele.com",
  "work": [
   {
+   "id": "called-shot",
+   "title": "Called Shot",
+   "line": "Four models rated the clips before the people did, and the answers are sealed.",
+   "year": 2026,
+   "date": "2026-11-30",
+   "inProgress": true,
+   "track": "drawing",
+   "url": "https://studionephele.com/work/called-shot",
+   "frame": {
+    "src": "https://studionephele.com/img/cs-seal-w640.webp",
+    "alt": "Sealed unread on 3 Dec 2026: the two seal hashes, one for amendment A11 (40 clips, 21 drawings) and one for A13 (110 clips)",
+    "credit": "Studio Nephele"
+   }
+  },
+  {
    "id": "mostly-giraffe",
    "title": "Mostly Giraffe",
    "line": "A one-minute wooden toy film in which every frame was drawn by code.",
