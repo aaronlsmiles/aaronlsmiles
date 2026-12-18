@@ -3,6 +3,17 @@
  "site": "https://studionephele.com",
  "work": [
   {
+   "id": "gate-memos",
+   "title": "Gate Memos",
+   "line": "Five real go and stop decisions from the studio's prototypes, as the memos behind them: what each build had to prove, what I decided, and where I bent my own rules. Now with a handover pack another team could pick up cold.",
+   "year": 2026,
+   "date": "2026-12-17",
+   "inProgress": true,
+   "track": null,
+   "url": "https://studionephele.com/work/gate-memos/",
+   "frame": null
+  },
+  {
    "id": "called-shot",
    "title": "Called Shot",
    "line": "Four models rated the clips before the people did, and the answers are sealed.",
