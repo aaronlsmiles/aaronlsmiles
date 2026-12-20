@@ -3,6 +3,21 @@
  "site": "https://studionephele.com",
  "work": [
   {
+   "id": "does-line-art-hide-less",
+   "title": "Does Line Art Hide Less?",
+   "line": "One yard, five looks, a hundred clips: the dice mattered more than the look.",
+   "year": 2026,
+   "date": "2026-12-20",
+   "inProgress": false,
+   "track": "drawing",
+   "url": "https://studionephele.com/work/does-line-art-hide-less",
+   "frame": {
+    "src": "https://studionephele.com/img/dlah-first-line-w640.webp",
+    "alt": "The line art first frame: a railway yard drawn in dark ink on a grey ground, two trains beside the tracks under a tangle of overhead wires",
+    "credit": "StillDrawn est-line-2 (Aaron Smiles), CC BY 4.0, doi:10.5281/zenodo.24107518, cropped"
+   }
+  },
+  {
    "id": "gate-memos",
    "title": "Gate Memos",
    "line": "Five real go and stop decisions from the studio's prototypes, as the memos behind them: what each build had to prove, what I decided, and where I bent my own rules. Now with two handover packs another team could pick up cold.",
@@ -161,7 +176,7 @@
    "frame": {
     "src": "https://studionephele.com/img/dt-real-f48-w640.webp",
     "alt": "The real glass tank, rebuilt from stereo and seen from where the dream's camera is two seconds in: grey walls, a floor and a pale card on the far side",
-    "credit": "UW-TransStereo, CC BY 4.0, doi:10.5281/zenodo.16753748"
+    "credit": "UW-TransStereo, CC BY 4.0, doi:10.5281/zenodo.16753748; depth by Stereo Anywhere and Depth Anything V2 (non-commercial), this picture CC BY-NC-SA 4.0"
    }
   },
   {
