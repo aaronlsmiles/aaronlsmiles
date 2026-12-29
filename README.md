@@ -40,7 +40,7 @@ Some new computer tools can turn a drawing into a moving video. They don't copy 
 <li><a href="https://studionephele.com/work/dive-twin"><strong>Dive Twin</strong></a>: Does a dreamed tank keep the real tank&#39;s shape? Scrub a dive against it. Made with Runway Gen-4.5.</li>
 <li><a href="https://studionephele.com/work/feel-the-depth"><strong>Feel the Depth</strong></a>: Find the bottle by ear: depth from real stereo frames, played as sound.</li>
 <li><a href="https://studionephele.com/work/onewishdubplate"><strong>One Wish Dubplate</strong></a>: Every wish granted in one ink drawing, and every wish paid for. Made with Runway Gen-4.5.</li>
-<li><a href="https://studionephele.com/work/octopusandthetree"><strong>The Octopus &amp; The Tree</strong></a>: My own verse love story, made into a picture-book film and a book. Made with Nano Banana 2.1.</li>
+<li><a href="https://studionephele.com/work/octopusandthetree"><strong>The Octopus &amp; The Tree</strong></a>: My own verse love story, made into a picture book and a working cut of a film. Made with Nano Banana 2.1.</li>
 <li><a href="https://studionephele.com/work/limntheroom"><strong>Limn the Room</strong></a>: What a regenerated video kept of the room, and what it limned.</li>
 </ul>
 
@@ -51,11 +51,11 @@ Some new computer tools can turn a drawing into a moving video. They don't copy 
 <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/desk-narrow-dark.svg">
 <source media="(max-width: 600px)" srcset="assets/desk-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/desk-wide-dark.svg">
-<img src="assets/desk-wide-light.svg" width="100%" alt="On the desk. In progress: Called Shot (since 30 Nov); Limn the Beat (since 8 Nov); Project Nephele (since 23 Jul); Off the Stencil (working title) (since 2 Nov); The Octopus &amp; The Tree (since 3 Nov). Pushed lately: onewishdubplate (20 Dec); blindpanel (20 Dec); divetwin (19 Dec); gate-memos (19 Dec); stilldrawn-explorer (16 Dec); called-shot (13 Dec).">
+<img src="assets/desk-wide-light.svg" width="100%" alt="On the desk. In progress: Called Shot (since 30 Nov); Limn the Beat (since 8 Nov); Project Nephele (since 23 Jul); Off the Stencil (working title) (since 2 Nov); The Octopus &amp; The Tree (since 3 Nov). Pushed lately: herebeink (29 Dec); onewishdubplate (29 Dec); divetwin (29 Dec); limntheroom (29 Dec); stilldrawn-explorer (29 Dec); gate-memos (29 Dec).">
 </picture>
 </a>
 
-Redrawn 28 Dec 2026 from the studio's Work list and GitHub.
+Redrawn 29 Dec 2026 from the studio's Work list and GitHub.
 
 ### Research and data
 
@@ -72,10 +72,10 @@ Everything else: [studionephele.com/research](https://studionephele.com/research
 <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/plate-narrow-dark.svg">
 <source media="(max-width: 600px)" srcset="assets/plate-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/plate-wide-dark.svg">
-<img src="assets/plate-wide-light.svg" width="100%" alt="The year in ink: 4,063 contributions from 2025-12-28 to 2026-12-28, one dot a day, bigger on busier days. The busiest day was 2026-11-03, with 217.">
+<img src="assets/plate-wide-light.svg" width="100%" alt="The year in ink: 4,185 contributions from 2025-12-28 to 2026-12-29, one dot a day, bigger on busier days. The busiest day was 2026-11-03, with 217.">
 </picture>
 
-4,063 contributions in the last year, 3,346 of them in private repos. One dot a day; the bigger the dot, the busier the day.
+4,185 contributions in the last year, 3,461 of them in private repos. One dot a day; the bigger the dot, the busier the day.
 
 <details>
 <summary>Credits, and how this page is made</summary>

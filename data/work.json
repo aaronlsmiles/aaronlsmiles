@@ -5,7 +5,7 @@
   {
    "id": "does-line-art-hide-less",
    "title": "Does Line Art Hide Less?",
-   "line": "One yard, five looks, a hundred clips: the dice mattered more than the look.",
+   "line": "One yard, five looks, 100 clips: the main count could not tell them apart.",
    "year": 2026,
    "date": "2026-12-20",
    "inProgress": false,
@@ -159,8 +159,8 @@
    "track": "drawing",
    "url": "https://studionephele.com/work/drift-where-nothing-should-move",
    "frame": {
-    "src": "https://studionephele.com/img/p46-panel-cu-line-2-w640.webp",
-    "alt": "A close-up drawn in line only: a pilot in goggles, grinning",
+    "src": "https://studionephele.com/img/p46-panel-est-line-1-w640.webp",
+    "alt": "A spiral staircase in a round stone tower, drawn in line only",
     "credit": "StillDrawn, CC BY 4.0, doi:10.5281/zenodo.24107518"
    }
   },
@@ -175,7 +175,7 @@
    "url": "https://studionephele.com/work/dive-twin",
    "frame": {
     "src": "https://studionephele.com/img/dt-real-f48-w640.webp",
-    "alt": "The real glass tank, rebuilt from stereo and seen from where the dream's camera is two seconds in: grey walls, a floor and a pale card on the far side",
+    "alt": "The real tank, rebuilt from stereo and seen from where the dream's camera is two seconds in: grey walls, a floor and a pale card on the far side",
     "credit": "UW-TransStereo, CC BY 4.0, doi:10.5281/zenodo.16753748; depth by Stereo Anywhere and Depth Anything V2 (non-commercial), this picture CC BY-NC-SA 4.0"
    }
   },
@@ -198,7 +198,7 @@
   {
    "id": "octopusandthetree",
    "title": "The Octopus & The Tree",
-   "line": "My own verse love story, made into a picture-book film and a book",
+   "line": "My own verse love story, made into a picture book and a working cut of a film",
    "year": 2026,
    "date": "2026-11-03",
    "inProgress": true,
@@ -271,7 +271,7 @@
   {
    "id": "teleoperation",
    "title": "Teleoperation rig",
-   "line": "Haptics and stereo distance for a remote arm",
+   "line": "Haptics and stereo distance in a teleoperation simulator",
    "year": 2022,
    "date": "2022",
    "inProgress": false,
