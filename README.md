@@ -51,11 +51,11 @@ Some new computer tools can turn a drawing into a moving video. They don't copy 
 <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/desk-narrow-dark.svg">
 <source media="(max-width: 600px)" srcset="assets/desk-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/desk-wide-dark.svg">
-<img src="assets/desk-wide-light.svg" width="100%" alt="On the desk. In progress: Called Shot (since 30 Nov); Limn the Beat (since 8 Nov); Project Nephele (since 23 Jul); Off the Stencil (working title) (since 2 Nov); The Octopus &amp; The Tree (since 3 Nov). Pushed lately: divetwin (30 Dec); blindpanel (30 Dec); onewishdubplate (30 Dec); herebeink (30 Dec); stilldrawn-explorer (30 Dec); limntheroom (29 Dec).">
+<img src="assets/desk-wide-light.svg" width="100%" alt="On the desk. In progress: Called Shot (since 30 Nov 2026); Limn the Beat (since 8 Nov 2026); Project Nephele (since 23 Jul 2026); Off the Stencil (working title) (since 2 Nov 2026); The Octopus &amp; The Tree (since 3 Nov 2026). Pushed lately: divetwin (30 Dec 2026); blindpanel (30 Dec 2026); onewishdubplate (30 Dec 2026); herebeink (30 Dec 2026); stilldrawn-explorer (30 Dec 2026); limntheroom (29 Dec 2026).">
 </picture>
 </a>
 
-Redrawn 31 Dec 2026 from the studio's Work list and GitHub.
+Redrawn 1 Jan 2027 from the studio's Work list and GitHub.
 
 ### Research and data
 
@@ -72,10 +72,10 @@ Everything else: [studionephele.com/research](https://studionephele.com/research
 <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/plate-narrow-dark.svg">
 <source media="(max-width: 600px)" srcset="assets/plate-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/plate-wide-dark.svg">
-<img src="assets/plate-wide-light.svg" width="100%" alt="The year in ink: 4,375 contributions from 2025-12-28 to 2026-12-31, one dot a day, bigger on busier days. The busiest day was 2026-11-03, with 217.">
+<img src="assets/plate-wide-light.svg" width="100%" alt="The year in ink: 4,383 contributions from 2025-12-28 to 2027-01-01, one dot a day, bigger on busier days. The busiest day was 2026-11-03, with 217.">
 </picture>
 
-4,375 contributions in the last year, 3,644 of them in private repos. One dot a day; the bigger the dot, the busier the day.
+4,383 contributions in the last year, 3,652 of them in private repos. One dot a day; the bigger the dot, the busier the day.
 
 <details>
 <summary>Credits, and how this page is made</summary>
